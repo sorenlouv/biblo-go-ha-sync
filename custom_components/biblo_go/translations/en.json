@@ -1,0 +1,28 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Choose the players configured in the Biblo GO! app. Add the corresponding Cast speakers if you use the volume buttons on Android.",
+        "data": {
+          "players": "Music Assistant players",
+          "receivers": "Google Cast speakers for Android (optional)"
+        }
+      },
+      "reconfigure": {
+        "description": "Choose the players configured in the Biblo GO! app. Add the corresponding Cast speakers if you use the volume buttons on Android.",
+        "data": {
+          "players": "Music Assistant players",
+          "receivers": "Google Cast speakers for Android (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_players": "Choose at least one Music Assistant player and only enabled entities from the indicated integration."
+    },
+    "abort": {
+      "already_configured": "Biblo GO! Sync is already configured.",
+      "no_supervisor": "Home Assistant OS with Supervisor is required.",
+      "reconfigure_successful": "Speakers updated."
+    }
+  }
+}

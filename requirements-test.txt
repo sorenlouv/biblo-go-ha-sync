@@ -1,0 +1,4 @@
+pytest-homeassistant==2026.12.3
+aiohasupervisor==0.11.0
+# Keep the adapter fixture compatible with Core's test harness.
+habluetooth==7.2.1

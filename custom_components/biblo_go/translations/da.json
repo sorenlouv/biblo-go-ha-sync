@@ -1,0 +1,28 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Vælg de samme afspillere som i Biblo GO!-appen. Tilføj de tilsvarende Cast-højttalere, hvis du vil bruge lydstyrkeknapperne på Android.",
+        "data": {
+          "players": "Music Assistant-afspillere",
+          "receivers": "Google Cast-højttalere til Android (valgfrit)"
+        }
+      },
+      "reconfigure": {
+        "description": "Vælg de samme afspillere som i Biblo GO!-appen. Tilføj de tilsvarende Cast-højttalere, hvis du vil bruge lydstyrkeknapperne på Android.",
+        "data": {
+          "players": "Music Assistant-afspillere",
+          "receivers": "Google Cast-højttalere til Android (valgfrit)"
+        }
+      }
+    },
+    "error": {
+      "invalid_players": "Vælg mindst én Music Assistant-afspiller og kun aktive enheder fra den angivne integration."
+    },
+    "abort": {
+      "already_configured": "Biblo GO! Sync er allerede konfigureret.",
+      "no_supervisor": "Home Assistant OS med Supervisor er påkrævet.",
+      "reconfigure_successful": "Højttalerne er opdateret."
+    }
+  }
+}
